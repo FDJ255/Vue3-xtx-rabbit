@@ -1,10 +1,16 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import OfflineNotice from './components/OfflineNotice.vue'
+</script>
 
 <template>
-  <el-button type="success">Success</el-button>
+  <!-- 离线状态提示 -->
+  <OfflineNotice />
+  
+  <!-- 一级路由出口 -->
+  <router-view></router-view>
 </template>
 
-<style scoped>
+<style scoped lang="scss">
 header {
   line-height: 1.5;
   max-height: 100vh;

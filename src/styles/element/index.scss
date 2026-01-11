@@ -1,3 +1,7 @@
+/*
+（1）此文件用于覆盖 Element-Plus 组件库的默认主题颜色 —— 使用以下自定义主题颜色(符合小兔鲜的主题颜色)
+*/
+
 /* 只需要重写你需要的即可 */
 @forward 'element-plus/theme-chalk/src/common/var.scss' with (
   $colors: (

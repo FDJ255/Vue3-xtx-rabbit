@@ -1,12 +1,16 @@
 {
   "extends": "@vue/tsconfig/tsconfig.dom.json",
-  "include": ["env.d.ts", "src/**/*", "src/**/*.vue"],
+  "include": ["env.d.ts", "src/**/*", "src/**/*.vue", "types/**/*"],
   "exclude": ["src/**/__tests__/*"],
   "compilerOptions": {
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
-
+    // paths ——  TypeScript 编译器使用的
+    // （1）TypeScript 类型检查
+    // （2）IDE（如 VSCode）的智能提示
+    // （3）编译时的路径解析
     "paths": {
       "@/*": ["./src/*"]
-    }
+    },
+    "types": ["node"]
   }
 }
